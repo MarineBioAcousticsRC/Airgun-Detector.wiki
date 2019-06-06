@@ -4,12 +4,7 @@
 To run the airgun detector:
 
 1. Download the Airgun-Detector and Triton folder and add it to your computer. 
-2. Open up MATLAB and add the Airgun-Detector and the Triton folder to your path. Make sure that Triton is in your MATLAB path as well otherwise you will probably get a MATLAB error:
-
-__`Undefined function 'utFindFiles' for input arguments of type 'cell'.`
-`Error in xcorr_explosion_p2_v3 (line 26)`
-`[PathFileList, FileList, PathList] =`__
-
+2. Open up MATLAB and add the Airgun-Detector and the Triton folder to your path. Make sure that Triton is in your MATLAB path as well otherwise you will probably get a MATLAB error.
 3. Open the script "**xcorr_airgun_df100.m**" from the Airgun-Detector file folder.
 4. Important lines to edit within the script are:
  - Line 19: Selects the input folder with all of the .xwav files to run through the detector. 
