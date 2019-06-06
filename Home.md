@@ -13,6 +13,6 @@ To run the airgun detector:
    airgun detector code folder).
 5. Hit run, selecting the df100 folder containing the xwav files. 
 6. The detector will begin. Detection mat files are generated in an "Airguns" folder created in the df100 folder. 
-7. If you want to convert the detection mat files into times when airguns occurred, use **merge_airguns_one_file.m** 
+7. After running your detections through GPL Review, if you want to convert the detection mat files into times when airguns occurred, use **merge_airguns_one_file.m** 
 
 Note: You will have to convert these times from CVS format to a date format in Excel!
